@@ -2,7 +2,7 @@
   "name": "stepmix",
   "package": "stepmix",
   "version": "1.0.0",
-  "title": "مكتبة stepmix — مكتبة stepmix للغة APL للغة APL",
+  "title": "مكتبة stepmix للغة APL",
   "description": "مكتبة stepmix للغة APL. كلمات عربية للغة APL تلف حزمة stepmix.",
   "entry": "stepmix_funcs.py",
   "license": "PSF-2.0",
