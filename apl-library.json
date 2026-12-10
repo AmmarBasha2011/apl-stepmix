@@ -1,20 +1,20 @@
 {
-  "name": "stepmix",
-  "package": "stepmix",
-  "version": "1.0.0",
-  "title": "مكتبة stepmix للغة APL",
-  "description": "مكتبة stepmix للغة APL. كلمات عربية للغة APL تلف حزمة stepmix.",
-  "entry": "stepmix_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "stepmix"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "stepmix"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-stepmix"
+ "name": "stepmix",
+ "package": "stepmix",
+ "version": "1.0.0",
+ "title": "مكتبة stepmix للغة APL",
+ "description": "تقدير نماذج الأصناف الكامنة بأسماء عربية: التوزيعات والبوتستراب.",
+ "entry": "stepmix_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "stepmix"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "stepmix"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-stepmix"
 }
